@@ -163,6 +163,13 @@ options.guiScale.tooltip.4=  4x to 10x - available on 4K displays
 options.guiScale.tooltip.5=Odd values (1x, 3x, 5x ...) are not compatible with Unicode.
 options.guiScale.tooltip.6=A smaller GUI may be faster.
 
+options.debugGuiScale=Debug GUI Scale
+options.debugGuiScale.tooltip.1=Debug GUI Scale
+options.debugGuiScale.tooltip.2=  Auto - maximal size
+options.debugGuiScale.tooltip.3=  1x to 3x - fixed size
+options.debugGuiScale.tooltip.4=  Unchanged - same as GUI Scale
+options.debugGuiScale.tooltip.5=A smaller GUI may be faster.
+
 options.vbo=Use VBOs
 options.vbo.tooltip.1=Vertex Buffer Objects
 options.vbo.tooltip.2=Uses an alternative rendering model which is usually
@@ -984,3 +991,11 @@ options.renderCloudsDistance.tooltip.1=Cloud Render Distance
 options.renderCloudsDistance.tooltip.2=  32 chunks - fast
 options.renderCloudsDistance.tooltip.3=  64 chunks - slower
 options.renderCloudsDistance.tooltip.4=  128 chunks - slowest
+
+options.exclusiveFullscreen.tooltip.1=Exclusive Fullscreen
+options.exclusiveFullscreen.tooltip.2=  ON - faster
+options.exclusiveFullscreen.tooltip.3=  OFF - slower
+options.exclusiveFullscreen.tooltip.4=Uses direct monitor control in fullscreen mode.
+options.exclusiveFullscreen.tooltip.5=Usually increases FPS and decreases mouse input lag.
+options.exclusiveFullscreen.tooltip.6=Not recommended when using multiple monitors.
+options.exclusiveFullscreen.tooltip.7=Effective after a RESTART!
