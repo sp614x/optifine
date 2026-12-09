@@ -655,7 +655,7 @@ Pixel Types
 Block ID mapping
 ================
 The block ID mapping is defined in "shaders/block.properties" included in the shader pack.
-Forge mods may add custom block mapping as "assets/<modid>/shaders/block.properties" in the mod JAR file.
+NeoForge mods may add custom block mapping as "assets/<modid>/shaders/block.properties" in the mod JAR file.
 The "block.properties" file can use conditional preprocessor directives (#ifdef, #if, etc.)
 For more details see section "Standard Macros" A to I. Option macros are also available.
 Format "block.<id>=<block1> <block2> ..."
@@ -694,7 +694,7 @@ For exaple:
 Item ID mapping
 ================
 The item ID mapping is defined in "shaders/item.properties" included in the shader pack.
-Forge mods may add custom item mapping as "assets/<modid>/shaders/item.properties" in the mod JAR file.
+NeoForge mods may add custom item mapping as "assets/<modid>/shaders/item.properties" in the mod JAR file.
 The "item.properties" file can use conditional preprocessor directives (#ifdef, #if, etc.)
 For more details see section "Standard Macros" A to I. Option macros are also available.
 Format "item.<id>=<item1> <item2> ..."
@@ -709,7 +709,7 @@ Only one line per item ID is allowed.
 Entity ID mapping
 =================
 The entity ID mapping is defined in "shaders/entity.properties" included in the shader pack.
-Forge mods may add custom entity mapping as "assets/<modid>/shaders/entity.properties" in the mod JAR file.
+NeoForge mods may add custom entity mapping as "assets/<modid>/shaders/entity.properties" in the mod JAR file.
 The "entity.properties" file can use conditional preprocessor directives (#ifdef, #if, etc.)
 For more details see section "Standard Macros" A to I. Option macros are also available.
 Format "entity.<id>=<entity1> <entity2> ..."
@@ -806,7 +806,6 @@ J. Render stages
  #define MC_RENDER_STAGE_DEBUG <const>                   // Debug renderers
  #define MC_RENDER_STAGE_HAND_SOLID <const>              // Solid handheld objects
  #define MC_RENDER_STAGE_TERRAIN_TRANSLUCENT <const>     // Terrain translucent
- #define MC_RENDER_STAGE_TRIPWIRE <const>                // Tripwire string
  #define MC_RENDER_STAGE_PARTICLES <const>               // Particles
  #define MC_RENDER_STAGE_CLOUDS <const>                  // Clouds
  #define MC_RENDER_STAGE_RAIN_SNOW <const>               // Rain and snow

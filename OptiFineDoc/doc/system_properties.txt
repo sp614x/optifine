@@ -43,3 +43,7 @@ cem.debug.models=<true|false>
 # Chunk debug keys
 # Enable chunk debug keys, see "debug_keys.txt"
 chunk.debug.keys=<true|false>
+
+# RenderDoc
+# Delay startup, wait for RenderDoc to be injected
+renderdoc.wait=<true|false>
