@@ -24,8 +24,9 @@
 # blaze                    head, stick1 ... stick12
 # bogged                   body, head, headwear, left_arm, right_arm, left_leg, right_leg, mushrooms
 # bogged_outer             body, head, headwear, left_arm, right_arm, left_leg, right_leg
-# breeze                   body, rods, head, wind_body, wind_middle, wind_bottom, wind_top
-# breeze_wind              body, rods, head, wind_body, wind_middle, wind_bottom, wind_top
+# breeze                   body, rods, head
+# breeze_eyes              body, head, eyes
+# breeze_wind              body, wind_body, wind_middle, wind_bottom, wind_top
 # breeze_wind_charge       <fallback to wind_charge>
 # camel                    body, hump, tail, head, left_ear, right_ear, back_left_leg, back_right_leg, front_left_leg, front_right_leg
 # camel_saddle             <camel parts>, saddle, reins, bridle
@@ -99,13 +100,14 @@
 # puffer_fish_big          body, fin_right, fin_left, spikes_front_top, spikes_middle_top, spikes_back_top, spikes_front_right, spikes_front_left, spikes_front_bottom, spikes_middle_bottom, spikes_back_bottom, spikes_back_right, spikes_back_left
 # puffer_fish_medium       body, fin_right, fin_left, spikes_front_top, spikes_back_top, spikes_front_right, spikes_back_right, spikes_back_left, spikes_front_left, spikes_back_bottom, spikes_front_bottom
 # puffer_fish_small        body, eye_right, eye_left, fin_right, fin_left, tail
-# rabbit                   body, left_foot, right_foot, left_thigh, right_thigh, left_arm, right_arm, head, right_ear, left_ear, tail, nose
+# rabbit                   body, left_thigh, right_thigh, left_arm, right_arm, head, right_ear, left_ear, tail
 # ravager                  body, head, jaw, leg1 ... leg4, neck
 # salmon                   body_front, body_back, head, fin_back_1, fin_back_2, tail, fin_right, fin_left
 # salmon_large             <fallback to salmon>
 # salmon_small             <fallback to salmon>
 # sheep                    body, head, leg1 ... leg4
 # sheep_wool               body, head, leg1 ... leg4
+# sheep_wool_undercoat     body, head, leg1 ... leg4 <fallback to sheep>
 # shield                   plate, handle
 # shulker                  base, lid, head
 # shulker_bullet           bullet
@@ -164,73 +166,59 @@
 #
 # Baby name                Part name
 # ======================== ======================================================
-# armadillo_baby           <fallback to armadillo>
+# armadillo_baby           body, head, left_ear, right_ear, right_ear_cube, back_left_leg, back_right_leg, front_left_leg, front_right_leg, cube, tail
 # armor_stand_small        <fallback to armor_stand>
-# axolotl_baby             <fallback to axolotl>
-# bee_baby                 <fallback to bee>
-# camel_baby               <fallback to camel>
-# camel_baby_saddle        <fallback to camel_saddle>
-# camel_husk_baby          <fallback to camel_husk>
-# camel_husk_baby_saddle   <fallback to camel_husk_saddle>
-# cat_baby                 <fallback to cat>
-# cat_baby_collar          <fallback to cat_collar>
-# chicken_baby             <fallback to chicken>
-# cold_chicken_baby        <fallback to cold_chicken>
-# cold_cow_baby            <fallback to cold_cow>
-# cold_pig_baby            <fallback to cold_pig>
-# cow_baby                 <fallback to cow>
-# dolphin_baby             <fallback to dolphin>
-# donkey_baby              <no fallback>
-# donkey_baby_saddle       <no fallback>
-# drowned_baby             <fallback to drowned>
-# drowned_baby_outer       <fallback to drowned_outer>
-# fox_baby                 <fallback to fox>
-# glow_squid_baby          <fallback to glow_squid>
-# goat_baby                <fallback to goat>
-# hoglin_baby              <fallback to hoglin>
-# horse_baby               <no fallback>
-# horse_baby_armor         <no fallback>
-# horse_baby_saddle        <no fallback>
-# husk_baby                <fallback to husk>
-# llama_baby               <fallback to llama>
-# llama_baby_decor         <fallback to llama_decor>
-# mooshroom_baby           <fallback to mooshroom>
-# mule_baby                <no fallback>
-# mule_baby_saddle         <no fallback>
-# nautilus_baby            <no fallback>
-# ocelot_baby              <fallback to ocelot>
-# panda_baby               <fallback to panda>
-# pig_baby                 <fallback to pig>
-# pig_baby_saddle          <fallback to pig_saddle>
-# piglin_baby              <fallback to piglin>
-# polar_bear_baby          <fallback to polar_bear>
-# rabbit_baby              <fallback to rabbit>
-# sheep_baby               <fallback to sheep>
-# sheep_baby_wool          <fallback to sheep_wool>
-# skeleton_horse_baby        <no fallback>
-# skeleton_horse_baby_armor  <no fallback>
-# skeleton_horse_baby_saddle <no fallback>
-# sniffer_baby             <fallback to sniffer>
-# squid_baby               <fallback to squid>
-# strider_baby             <fallback to strider>
-# strider_baby_saddle      <fallback to strider_saddle>
-# trader_llama_baby        <fallback to trader_llama>
-# trader_llama_baby_decor  <fallback to trader_llama_decor>
-# turtle_baby              <fallback to turtle>
-# villager_baby            <fallback to villager>
-# warm_chicken_baby        <fallback to warm_chicken>
-# warm_cow_baby            <fallback to warm_cow>
-# warm_pig_baby            <fallback to warm_pig>
-# wolf_baby                <fallback to wolf>
-# wolf_baby_armor          <fallback to wolf_armor>
-# wolf_baby_collar         <fallback to wolf_collar>
-# zoglin_baby              <fallback to zoglin>
-# zombie_baby              <fallback to zombie>
-# zombie_horse_baby        <no fallback>
-# zombie_horse_baby_armor  <no fallback>
-# zombie_horse_baby_saddle <no fallback>
-# zombie_villager_baby     <fallback to zombie_villager>
-# zombified_piglin_baby    <fallback to zombified_piglin>
+# axolotl_baby             body, head, leg1 ... leg4, tail, top_gills, left_gills, right_gills
+# bee_baby                 body, torso, right_wing, left_wing, front_legs, middle_legs, back_legs, stinger
+# camel_baby               body, tail, head, left_ear, right_ear, back_left_leg, back_right_leg, front_left_leg, front_right_leg
+# cat_baby                 body, head, tail, tail2, back_left_leg, back_right_leg, front_left_leg, front_right_leg
+# cat_baby_collar          <fallback to cat_baby>
+# chicken_baby             body, right_leg, left_leg, right_wing, left_wing
+# cold_chicken_baby        body, right_leg, left_leg, right_wing, left_wing
+# cold_cow_baby            body, head, leg1 ... leg4
+# cold_pig_baby            body, head, leg1 ... leg4
+# cow_baby                 body, head, leg1 ... leg4
+# dolphin_baby             body, back_fin, left_fin, right_fin, tail, tail_fin, head
+# donkey_baby              body, neck, back_right_leg, back_left_leg, front_right_leg, front_left_leg, tail, head, left_ear, right_ear, left_chest, right_chest
+# drowned_baby             body, head, headwear, left_arm, right_arm, left_leg, right_leg
+# drowned_baby_outer       body, head, headwear, left_arm, right_arm, left_leg, right_leg
+# fox_baby                 body, head, leg1 ... leg4, tail
+# glow_squid_baby          body, tentacle1 ... tentacle8
+# goat_baby                body, head, leg1 ... leg4, left_horn, right_horn
+# hoglin_baby              body, head, right_ear, left_ear, front_right_leg, front_left_leg, back_right_leg, back_left_leg
+# horse_baby               body, neck, back_right_leg, back_left_leg, front_right_leg, front_left_leg, tail, head, left_ear, right_ear
+# husk_baby                body, head, headwear, left_arm, right_arm, left_leg, right_leg
+# llama_baby               body, head, leg1 ... leg4, chest_right, chest_left
+# llama_baby_decor         body, head, leg1 ... leg4, chest_right, chest_left
+# mooshroom_baby           body, head, leg1 ... leg4
+# mule_baby                body, neck, back_right_leg, back_left_leg, front_right_leg, front_left_leg, tail, head, left_ear, right_ear, left_chest, right_chest
+# nautilus_baby            body, shell, upper_mouth, inner_mouth, lower_mouth
+# ocelot_baby              body, head, tail, tail2, back_left_leg, back_right_leg, front_left_leg, front_right_leg
+# panda_baby               body, head, leg1 ... leg4
+# pig_baby                 body, head, leg1 ... leg4
+# piglin_baby              body, head, headwear, left_arm, right_arm, left_leg, right_leg, left_ear, right_ear
+# polar_bear_baby          body, head, leg1 ... leg4
+# rabbit_baby              body, left_thigh, right_thigh, left_arm, right_arm, head, right_ear, left_ear, tail
+# sheep_baby               body, head, leg1 ... leg4
+# sheep_baby_wool          body, head, leg1 ... leg4
+# skeleton_horse_baby      body, neck, back_right_leg, back_left_leg, front_right_leg, front_left_leg, tail, head, left_ear, right_ear
+# sniffer_baby             body, back_left_leg, back_right_leg, middle_left_leg, middle_right_leg, front_left_leg, front_right_leg, head, left_ear, right_ear, nose, lower_beak
+# squid_baby               body, tentacle1 ... tentacle8
+# strider_baby             body, right_leg, left_leg, bristle0, bristle1, bristle2
+# trader_llama_baby        body, head, leg1 ... leg4, chest_right, chest_left
+# trader_llama_baby_decor  body, head, leg1 ... leg4, chest_right, chest_left
+# turtle_baby              body, head, leg1 ... leg4
+# villager_baby            body, head, headwear, headwear2, arms, right_leg, left_leg, nose
+# warm_chicken_baby        body, right_leg, left_leg, right_wing, left_wing
+# warm_cow_baby            body, head, leg1 ... leg4
+# warm_pig_baby            body, head, leg1 ... leg4
+# wolf_baby                body, head, leg1 ... leg4, tail
+# wolf_baby_collar         <fallback to wolf_baby>
+# zoglin_baby              body, head, right_ear, left_ear, front_right_leg, front_left_leg, back_right_leg, back_left_leg
+# zombie_baby              body, head, headwear, left_arm, right_arm, left_leg, right_leg
+# zombie_horse_baby        body, neck, back_right_leg, back_left_leg, front_right_leg, front_left_leg, tail, head, left_ear, right_ear
+# zombie_villager_baby     body, head, headwear, left_arm, right_arm, left_leg, right_leg
+# zombified_piglin_baby    body, head, headwear, left_arm, right_arm, left_leg, right_leg, left_ear, right_ear
 #
 # Boats                    Part name
 # ======================== ======================================================
@@ -254,18 +242,20 @@
 # ======================== ======================================================
 # banner_base              stand, top (fallback to banner)
 # banner_flag              slate (fallback to banner)
-# bed                      head, foot, leg1 ... leg4
 # bell                     body, base
 # book                     cover_right, cover_left, pages_right, pages_left, flipping_page_right, flipping_page_left, book_spine
 # chest                    base, lid, knob
 # chest_left               base, lid, knob
 # chest_right              base, lid, knob
 # conduit                  eye, wind, base, cage
+# copper_golem_statue          body, head, right_arm, left_arm, right_leg, left_leg
+# copper_golem_statue_sitting  body, head, right_arm, left_arm, right_leg, left_leg
+# copper_golem_statue_running  body, head, right_arm, left_arm, right_leg, left_leg
+# copper_golem_statue_star     body, head, right_arm, left_arm, right_leg, left_leg
 # decorated_pot            neck, front, back, left, right, top, bottom
 # enchanting_book          <fallback to book>
 # enchanting_screen_book   <fallback to enchanting_book>
 # ender_chest              base, lid, knob
-# hanging_sign             board, plank, chains, chain_left1, chain_left2, chain_right1, chain_right2, chains_v
 # head_creeper             head
 # head_dragon              head, jaw
 # head_piglin              head, left_ear, right_ear
@@ -275,11 +265,9 @@
 # head_zombie              head
 # lectern_book             <fallback to book>
 # shulker_box              base, lid
-# sign                     board, stick
 # trapped_chest            base, lid, knob
 # trapped_chest_left       base, lid, knob
 # trapped_chest_right      base, lid, knob
-# wall_sign                board <fallback to sign>
 #
 # Model variants              Variant
 # =========================== ======================================================
@@ -287,11 +275,8 @@
 # <variant>_chest_boat        oak, spruce, birch, jungle, acacia, cherry, dark_oak, pale_oak, mangrove (fallback to chest_boat)
 # <variant>_boat_patch        oak, spruce, birch, jungle, acacia, cherry, dark_oak, pale_oak, mangrove (fallback to boat_patch)
 # <variant>_chest_boat_patch  oak, spruce, birch, jungle, acacia, cherry, dark_oak, pale_oak, mangrove (fallback to boat_patch)
-# <variant>_sign              oak, spruce, birch, jungle, acacia, cherry, dark_oak, pale_oak, mangrove, crimson, warped, bamboo (fallback to sign)
-# <variant>_wall_sign         oak, spruce, birch, jungle, acacia, cherry, dark_oak, pale_oak, mangrove, crimson, warped, bamboo (fallback to wall_sign)
-# <variant>_hanging_sign      oak, spruce, birch, jungle, acacia, cherry, dark_oak, pale_oak, mangrove, crimson, warped, bamboo (fallback to hanging_sign)
 #
-# All models except "banner", "bed", "conduit" and "decorated_pot" have a "root" part.
+# All models except "banner", "conduit" and "decorated_pot" have a "root" part.
 # Only the elements "models" and "part" are required. 
 #
 # Note: This is not a valid JSON format and it should only be used as a reference  
@@ -355,15 +340,6 @@ nbt.1.Type=spruce
 
 models.2=3
 nbt.2.Type=birch
-
-######################################################################
-# Bed variants
-# bed.properties, bed.jem, bed2.jem, bed3.jem
-models.1=2
-blocks.1=black_bed
-
-models.2=3
-blocks.2=orange_bed
 
 ######################################################################
 # External resources:
