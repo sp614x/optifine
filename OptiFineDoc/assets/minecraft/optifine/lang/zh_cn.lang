@@ -8,6 +8,7 @@
 #   shengjing1 From MCBBS 2012-11-20 ---- 2013-4-20
 
 #   一些约定：中文间标点用全角，数字或英文间标点用半角+空格；
+#   因为Optifine的单行文字变红只会检测行尾半角感叹号，可使用§c来上色；
 #   凡是某个选项后的“较快”“较慢”“默认”一律以括号标记，不论原语言文件是括号还是逗号；若默认和较快较慢之类并列，将默认放于选项首，否则放于选项尾。
 #   这些约定不必须遵守，我只是认为这样能增强可读性。具体示例参见下文。
 
@@ -175,6 +176,13 @@ options.guiScale.tooltip.3=  小、中、大 - 1x到3x
 options.guiScale.tooltip.4=  4x到10x - 在4K分辨率下可用
 options.guiScale.tooltip.5=奇数值（1x、3x、5x等）与Unicode不兼容。
 options.guiScale.tooltip.6=较小的界面或许会更快。
+
+options.debugGuiScale=调试界面缩放
+options.debugGuiScale.tooltip.1=调试界面缩放
+options.debugGuiScale.tooltip.2=  自动 - 最大尺寸
+options.debugGuiScale.tooltip.3=  1x到3x - 固定尺寸
+options.debugGuiScale.tooltip.4=  不变 - 与界面尺寸一致
+options.debugGuiScale.tooltip.5=较小的界面或许会更快。
 
 options.vbo=启用顶点缓冲器
 options.vbo.tooltip.1=顶点缓冲区对象使用一种
@@ -408,7 +416,7 @@ of.options.AA_LEVEL.tooltip.4=抗锯齿对锯齿状的线条和鲜明的色彩�
 of.options.AA_LEVEL.tooltip.5=平滑处理。
 of.options.AA_LEVEL.tooltip.6=启用它可能会大幅降低FPS。
 of.options.AA_LEVEL.tooltip.7=并非所有级别都被显卡支持。
-of.options.AA_LEVEL.tooltip.8=重启后生效！
+of.options.AA_LEVEL.tooltip.8=§c重启后生效！
 
 of.options.AF_LEVEL=各向异性过滤
 of.options.AF_LEVEL.tooltip.1=各向异性过滤
@@ -1006,3 +1014,11 @@ options.renderCloudsDistance.tooltip.1=云层渲染距离
 options.renderCloudsDistance.tooltip.2=  32区块 - 较快
 options.renderCloudsDistance.tooltip.3=  64区块 - 较慢
 options.renderCloudsDistance.tooltip.4=  128区块 - 最慢
+
+options.exclusiveFullscreen.tooltip.1=独占全屏
+options.exclusiveFullscreen.tooltip.2=  开启 - 更快
+options.exclusiveFullscreen.tooltip.3=  关闭 - 更慢
+options.exclusiveFullscreen.tooltip.4=在全屏模式下直接控制显示屏。
+options.exclusiveFullscreen.tooltip.5=通常会增加FPS并降低鼠标输入延迟。
+options.exclusiveFullscreen.tooltip.6=在使用多显示屏时不推荐。
+options.exclusiveFullscreen.tooltip.7=§c重启后生效！
