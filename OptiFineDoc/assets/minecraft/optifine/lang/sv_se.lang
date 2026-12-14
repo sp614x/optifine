@@ -1,5 +1,5 @@
 # Contributors of Swedish localization #
-#   Regnander (_Spitz) 2016-01-18 ---- 2026-01-26
+#   Regnander (_Spitz) 2016-01-18 ---- 2026-12-14
 
 # General
 of.general.ambiguous=tvetydig
@@ -165,6 +165,13 @@ options.guiScale.tooltip.3=  Liten, Normal, Stor - 1x till 3x
 options.guiScale.tooltip.4=  4x till 10x - tillgängliga på 4K-skärmar
 options.guiScale.tooltip.5=Udda värden (1x, 3x, 5x...) är inte kompatibla med Unicode.
 options.guiScale.tooltip.6=Ett mindre gränssnitt kan vara snabbare.
+
+options.debugGuiScale=F3-skala
+options.debugGuiScale.tooltip.1=F3-skala
+options.debugGuiScale.tooltip.2=  Automatisk - maximal storlek
+options.debugGuiScale.tooltip.3=  1x till 3x - fast storlek
+options.debugGuiScale.tooltip.4=  Oförändrad - samma som gränssnittsskalan
+options.debugGuiScale.tooltip.5=Ett mindre gränssnitt kan vara snabbare.
 
 options.vbo=Använd VBO
 options.vbo.tooltip.1=Vertex Buffer Objects
@@ -998,3 +1005,11 @@ options.renderCloudsDistance.tooltip.2=  32 datablock - snabbt
 options.renderCloudsDistance.tooltip.3=  64 datablock - långsammare
 options.renderCloudsDistance.tooltip.4=  128 datablock - långsammast
 
+options.exclusiveFullscreen.tooltip.1=Exklusiv helskärm
+options.exclusiveFullscreen.tooltip.2=  ON - snabbare
+options.exclusiveFullscreen.tooltip.3=  OFF - långsammare
+options.exclusiveFullscreen.tooltip.4=Använder direkt skärmkontroll i helskärmsläge.
+options.exclusiveFullscreen.tooltip.5=Ökar vanligtvis bildfrekvensen och minskar musens 
+options.exclusiveFullscreen.tooltip.6=inmatningsfördröjning.
+options.exclusiveFullscreen.tooltip.7=Rekommenderas inte för flera skärmar.
+options.exclusiveFullscreen.tooltip.8=Kräver OMSTART!
