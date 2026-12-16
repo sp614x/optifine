@@ -1,6 +1,6 @@
 # Contributors of British English (upside down) #
 #   DaDodger and sp614x for creating en_gb.lang
-#   Regnander (_Spitz) for converting and proofreading the result 2019-02-11 ---- 2024-12-10
+#   Regnander (_Spitz) for converting and proofreading the result 2019-02-11 ---- 2026-12-16
 
 # General
 of.general.ambiguous=snonᵷᴉqɯɐ
@@ -22,11 +22,17 @@ of.key.zoom=ɯooZ
 of.message.aa.shaders2=˙sɹǝpɐɥS ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ
 of.message.aa.shaders1=˙uoᴉʇdo sᴉɥʇ ǝꞁqɐuǝ oʇ sɹǝpɐɥS ǝꞁqɐsᴉp ǝsɐǝꞁԀ
 
-of.message.aa.gf2=˙sɔᴉɥdɐɹ⅁ snoꞁnqɐℲ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ
-of.message.aa.gf1=˙ʎɔuɐℲ ɹo ʇsɐℲ oʇ sɔᴉɥdɐɹ⅁ ʇǝs ǝsɐǝꞁԀ
+of.message.aa.gf2=˙ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ
+of.message.aa.gf1=˙ℲℲO oʇ ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI ʇǝs ǝsɐǝꞁԀ
+
+of.message.aa.tf2=˙ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ
+of.message.aa.tf1=˙ǝuoN oʇ ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘ ʇǝs ǝsɐǝꞁԀ
 
 of.message.af.shaders2=˙sɹǝpɐɥS ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉɹǝʇꞁᴉℲ ɔᴉdoɹʇosᴉuⱯ
 of.message.af.shaders1=˙uoᴉʇdo sᴉɥʇ ǝꞁqɐuǝ oʇ sɹǝpɐɥS ǝꞁqɐsᴉp ǝsɐǝꞁԀ
+
+of.message.af.tf2=˙ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉɹǝʇꞁᴉℲ ɔᴉdoɹʇosᴉuⱯ
+of.message.af.tf1=˙ǝuoN oʇ ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘ ʇǝs ǝsɐǝꞁԀ
 
 of.message.fr.shaders2=˙sɹǝpɐɥS ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ɹǝpuǝᴚ ʇsɐℲ
 of.message.fr.shaders1=˙uoᴉʇdo sᴉɥʇ ǝꞁqɐuǝ oʇ sɹǝpɐɥS ǝꞁqɐsᴉp ǝsɐǝꞁԀ
@@ -43,14 +49,26 @@ of.message.shaders.af1=˙ℲℲO oʇ ᵷuᴉɹǝʇꞁᴉℲ ɔᴉdoɹʇosᴉuⱯ
 of.message.shaders.fr2=˙ɹǝpuǝᴚ ʇsɐℲ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou ǝɹɐ sɹǝpɐɥS
 of.message.shaders.fr1=˙ℲℲO oʇ ɹǝpuǝᴚ ʇsɐℲ <- ǝɔuɐɯɹoɟɹǝԀ ʇǝs ǝsɐǝꞁԀ
 
-of.message.shaders.gf2=˙sɔᴉɥdɐɹ⅁ snoꞁnqɐℲ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou ǝɹɐ sɹǝpɐɥS
-of.message.shaders.gf1=˙ʎɔuɐℲ ɹo ʇsɐℲ oʇ sɔᴉɥdɐɹ⅁ ʇǝs ǝsɐǝꞁԀ
+of.message.shaders.gf2=˙ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou ǝɹɐ sɹǝpɐɥS
+of.message.shaders.gf1=˙ℲℲO oʇ ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI ʇǝs ǝsɐǝꞁԀ
 
 of.message.shaders.an2=˙ɥdʎꞁᵷɐuⱯ ᗡƐ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou ǝɹɐ sɹǝpɐɥS
 of.message.shaders.an1=˙ℲℲO oʇ ɥdʎꞁᵷɐuⱯ ᗡƐ <- ɹǝɥʇO ʇǝs ǝsɐǝꞁԀ
 
 of.message.shaders.nv2=%s :uoᴉsɹǝʌ ǝuᴉℲᴉʇdO ɹǝʍǝu ɐ sǝɹᴉnbǝɹ ʞɔɐd ɹǝpɐɥs sᴉɥ⟘
 of.message.shaders.nv1=¿ǝnuᴉʇuoɔ oʇ ʇuɐʍ noʎ ǝɹns noʎ ǝɹⱯ
+
+of.message.tf.aa2=˙ᵷuᴉsɐᴉꞁɐᴉʇuⱯ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘
+of.message.tf.aa1=˙ǝɯɐᵷ ǝɥʇ ʇɹɐʇsǝɹ puɐ ℲℲO oʇ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ <- ʎʇᴉꞁɐnꝹ ʇǝs ǝsɐǝꞁԀ
+
+of.message.tf.af2=˙ᵷuᴉɹǝʇꞁᴉℲ ɔᴉdoɹʇosᴉuⱯ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘
+of.message.tf.af1=˙ǝɯɐᵷ ǝɥʇ ʇɹɐʇsǝɹ puɐ ℲℲO oʇ ᵷuᴉɹǝʇꞁᴉℲ ɔᴉdoɹʇosᴉuⱯ <- ʎʇᴉꞁɐnꝹ ʇǝs ǝsɐǝꞁԀ
+
+of.message.it.aa2=˙ᵷuᴉsɐᴉꞁɐᴉʇuⱯ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI
+of.message.it.aa1=˙ǝɯɐᵷ ǝɥʇ ʇɹɐʇsǝɹ puɐ ℲℲO oʇ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ <- ʎʇᴉꞁɐnꝹ ʇǝs ǝsɐǝꞁԀ
+
+of.message.it.sh2=˙sɹǝpɐɥS ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou sᴉ ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI
+of.message.it.sh1=˙uoᴉʇdo sᴉɥʇ ǝꞁqɐuǝ oʇ sɹǝpɐɥS ǝꞁqɐsᴉp ǝsɐǝꞁԀ
 
 of.message.newVersion=§f§e%s§f :ǝꞁqɐꞁᴉɐʌɐ sᴉ uoᴉsɹǝʌ §eǝuᴉℲᴉʇdO§r ʍǝu Ɐ
 of.message.java64Bit=§f˙ǝɔuɐɯɹoɟɹǝd ǝsɐǝɹɔuᴉ oʇ §eɐʌɐſ ʇᴉq-߈9§r ꞁꞁɐʇsuᴉ uɐɔ no⅄
@@ -106,19 +124,19 @@ options.renderDistance.tooltip.3=pǝʇɐɔoꞁꞁɐ WⱯᴚ ᗺ⅁ᘔ spǝǝu '�
 options.renderDistance.tooltip.2=pǝʇɐɔoꞁꞁɐ WⱯᴚ ᗺ⅁Ɛ spǝǝu 'ɯ߈ᘔ0⥝ - snoɹɔᴉpnꞀ ߈9  
 options.renderDistance.tooltip.1=˙spꞁɹoʍ ꞁɐɔoꞁ uᴉ ǝʌᴉʇɔǝɟɟǝ ʎꞁuo ǝɹɐ ɹɐℲ 9⥝ ɹǝʌo sǝnꞁɐΛ
 
+options.simulationDistance.tooltip.7=ǝɔuɐʇsᴉp uoᴉʇɐꞁnɯᴉS
+options.simulationDistance.tooltip.6=(ɹǝʇsɐɟ) ꞁɐɯɹoN - ᘔ⥝-ϛ  
+options.simulationDistance.tooltip.5=(ɹǝʍoꞁs) ɹɐℲ - ߈ᘔ-Ɛ⥝  
+options.simulationDistance.tooltip.4=(ʇsǝʍoꞁs) ǝɯǝɹʇxƎ - ᘔƐ-ϛᘔ  
+options.simulationDistance.tooltip.3=sǝᴉʇᴉʇuǝ puɐ sʞunɥɔ ǝɥʇ ɹǝʎɐꞁd ǝɥʇ ɯoɹɟ ɹɐɟ ʍoɥ sꞁoɹʇuoƆ
+options.simulationDistance.tooltip.2=˙pǝʇɐpdn ᵷuᴉǝq ǝɹɐ
+options.simulationDistance.tooltip.1=˙sǝʞᴉds ᵷɐꞁ ʇuɐɔᴉɟᴉuᵷᴉs ǝɔnpoɹd ʎɐɯ sǝnꞁɐʌ ɹǝɥᵷᴉH
+
 options.entityDistanceScaling.tooltip.5=ǝɔuɐʇsᴉp ɹǝpuǝɹ ʎʇᴉʇuƎ
 options.entityDistanceScaling.tooltip.4=ɹǝʇsɐɟ - %%0ϛ  
 options.entityDistanceScaling.tooltip.3=ʇꞁnɐɟǝp - %%00⥝  
 options.entityDistanceScaling.tooltip.2=ɹǝʍoꞁs - %%00ϛ  
 options.entityDistanceScaling.tooltip.1=˙uʍoɥs ǝɹɐ sǝᴉʇᴉʇuǝ ɥɔᴉɥʍ ʇɐ ǝɔuɐʇsᴉp ɯnɯᴉxɐɯ ǝɥʇ sǝᴉɟᴉpoW
-
-options.simulationDistance.tooltip.7=ǝɔuɐʇsᴉp uoᴉʇɐꞁnɯᴉS
-options.simulationDistance.tooltip.6=(ɹǝʇsɐɟ) ꞁɐɯɹoN - ᘔ⥝-ϛ  
-options.simulationDistance.tooltip.5=(ɹǝʍoꞁs) ɹɐℲ - ߈ᘔ-Ɛ⥝  
-options.simulationDistance.tooltip.4=(ʇsǝʍoꞁs) ǝɯǝɹʇxƎ - ᘔƐ-ϛᘔ  
-options.simulationDistance.tooltip.3= sǝᴉʇᴉʇuǝ puɐ sʞunɥɔ ǝɥʇ ɹǝʎɐꞁd ǝɥʇ ɯoɹɟ ɹɐɟ ʍoɥ sꞁoɹʇuoƆ
-options.simulationDistance.tooltip.2= ˙pǝʇɐpdn ᵷuᴉǝq ǝɹɐ
-options.simulationDistance.tooltip.1=˙sǝʞᴉds ᵷɐꞁ ʇuɐɔᴉɟᴉuᵷᴉs ǝɔnpoɹd ʎɐɯ sǝnꞁɐʌ ɹǝɥᵷᴉH
 
 options.ao.tooltip.4=ᵷuᴉʇɥᵷᴉꞁ ɥʇooɯS
 options.ao.tooltip.3=(ɹǝʇsɐɟ) ᵷuᴉʇɥᵷᴉꞁ ɥʇooɯs ou - ℲℲO  
@@ -148,6 +166,13 @@ options.guiScale.tooltip.4=xƐ oʇ x⥝ - ǝᵷɹɐꞀ 'ꞁɐɯɹoN 'ꞁꞁɐɯS
 options.guiScale.tooltip.3=sʎɐꞁdsᴉp Ʞ߈ uo ǝꞁqɐꞁᴉɐʌɐ - x0⥝ oʇ x߈  
 options.guiScale.tooltip.2=˙ǝpoɔᴉu∩ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇou ǝɹɐ (˙˙˙ xϛ 'xƐ 'x⥝) sǝnꞁɐʌ ppO
 options.guiScale.tooltip.1=˙ɹǝʇsɐɟ ǝq ʎɐɯ I∩⅁ ɹǝꞁꞁɐɯs Ɐ
+
+options.debugGuiScale=ǝꞁɐɔS I∩⅁ ᵷnqǝᗡ
+options.debugGuiScale.tooltip.5=ǝꞁɐɔS I∩⅁ ᵷnqǝᗡ
+options.debugGuiScale.tooltip.4=ǝzᴉs ꞁɐɯᴉxɐɯ - oʇnⱯ  
+options.debugGuiScale.tooltip.3=ǝzᴉs pǝxᴉɟ - xƐ oʇ x⥝  
+options.debugGuiScale.tooltip.2=ǝꞁɐɔS I∩⅁ sɐ ǝɯɐs - pǝᵷuɐɥɔu∩  
+options.debugGuiScale.tooltip.1=˙ɹǝʇsɐɟ ǝq ʎɐɯ I∩⅁ ɹǝꞁꞁɐɯs Ɐ
 
 options.vbo=sOᗺΛ ǝs∩
 options.vbo.tooltip.3=sʇɔǝɾqO ɹǝɟɟnᗺ xǝʇɹǝΛ
@@ -239,7 +264,7 @@ of.options.shaders.ANTIALIASING.tooltip.7=ᵷuᴉsɐᴉꞁɐᴉʇuⱯ
 of.options.shaders.ANTIALIASING.tooltip.6=(ɹǝʇsɐɟ) ᵷuᴉsɐᴉꞁɐᴉʇuɐ ou (ʇꞁnɐɟǝp) - ℲℲO  
 of.options.shaders.ANTIALIASING.tooltip.5=(ɹǝʍoꞁs) sǝᵷpǝ puɐ sǝuᴉꞁ pǝsɐᴉꞁɐᴉʇuɐ - x߈ 'xᘔ ⱯⱯXℲ  
 of.options.shaders.ANTIALIASING.tooltip.4=sɥʇooɯs ɥɔᴉɥʍ ʇɔǝɟɟǝ ᵷuᴉssǝɔoɹd-ʇsod ɐ sᴉ ⱯⱯXℲ
-of.options.shaders.ANTIALIASING.tooltip.3=˙suoᴉʇᴉsuɐɹʇ ɹoꞁoɔ dɹɐɥs puɐ sǝuᴉꞁ pǝᵷᵷɐɾ
+of.options.shaders.ANTIALIASING.tooltip.3=˙suoᴉʇᴉsuɐɹʇ ɹnoꞁoɔ dɹɐɥs puɐ sǝuᴉꞁ pǝᵷᵷɐɾ
 of.options.shaders.ANTIALIASING.tooltip.2=ᵷuᴉsɐᴉꞁɐᴉʇuɐ ꞁɐuoᴉʇᴉpɐɹʇ uɐɥʇ ɹǝʇsɐɟ sᴉ ʇI
 of.options.shaders.ANTIALIASING.tooltip.1=˙sɹǝpɐɥs ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ sᴉ puɐ
 
@@ -278,7 +303,7 @@ of.options.shaders.SHADOW_RES_MUL.tooltip.6=(ʇꞁnɐɟǝp) pɹɐpuɐʇs - x⥝
 of.options.shaders.SHADOW_RES_MUL.tooltip.5=(ʇsǝʍoꞁs) ɥᵷᴉɥ - xᘔ  
 of.options.shaders.SHADOW_RES_MUL.tooltip.4=dɐɯ ʍopɐɥs ǝɥʇ ɟo ǝzᴉs ǝɥʇ sꞁoɹʇuoɔ ʎʇᴉꞁɐnb ʍopɐɥS
 of.options.shaders.SHADOW_RES_MUL.tooltip.3=˙ʞɔɐd ɹǝpɐɥs ǝɥʇ ʎq pǝsn ǝɹnʇxǝʇ
-of.options.shaders.SHADOW_RES_MUL.tooltip.2=˙sʍopɐɥs ɹǝsɹɐoɔ 'ʇɔɐxǝuᴉ = sǝnꞁɐʌ ɹǝʍoꞀ
+of.options.shaders.SHADOW_RES_MUL.tooltip.2=˙sʍopɐɥs ɹǝsɹɐoɔ 'ʇɔɐxǝun = sǝnꞁɐʌ ɹǝʍoꞀ
 of.options.shaders.SHADOW_RES_MUL.tooltip.1=˙sʍopɐɥs ɹǝuᴉɟ 'pǝꞁᴉɐʇǝp = sǝnꞁɐʌ ɹǝɥᵷᴉH
 
 of.options.shaders.HAND_DEPTH_MUL=ɥʇdǝᗡ puɐH
@@ -337,6 +362,9 @@ of.options.performanceTitle=sᵷuᴉʇʇǝS ǝɔuɐɯɹoɟɹǝԀ
 
 of.options.animations=˙˙˙suoᴉʇɐɯᴉuⱯ
 of.options.animationsTitle=sᵷuᴉʇʇǝS uoᴉʇɐɯᴉuⱯ
+
+of.options.vanilla=˙˙˙ɐꞁꞁᴉuɐΛ
+of.options.vanillaTitle=sᵷuᴉʇʇǝS ɐꞁꞁᴉuɐΛ
 
 of.options.other=˙˙˙ɹǝɥʇO
 of.options.otherTitle=sᵷuᴉʇʇǝS ɹǝɥʇO
@@ -398,7 +426,7 @@ of.options.RANDOM_ENTITIES=sǝᴉʇᴉʇuƎ ɯopuɐᴚ
 of.options.RANDOM_ENTITIES.tooltip.6=sǝᴉʇᴉʇuƎ ɯopuɐᴚ
 of.options.RANDOM_ENTITIES.tooltip.5=ɹǝʇsɐɟ 'sǝᴉʇᴉʇuǝ ɯopuɐɹ ou - ℲℲO  
 of.options.RANDOM_ENTITIES.tooltip.4=ɹǝʍoꞁs 'sǝᴉʇᴉʇuǝ ɯopuɐɹ - NO  
-of.options.RANDOM_ENTITIES.tooltip.3=˙sǝᴉʇᴉʇuǝ ǝɯɐᵷ ǝɥʇ ɹoɟ sǝɹnʇxǝʇ ɯopuɐɹ sǝsn sǝᴉʇᴉʇuǝ ɯopuɐᴚ
+of.options.RANDOM_ENTITIES.tooltip.3=˙sǝᴉʇᴉʇuǝ ǝɯɐᵷ ɹoɟ ǝɹnʇxǝʇ ɯopuɐɹ ɐ sʍoɥs sǝᴉʇᴉʇuǝ ɯopuɐᴚ
 of.options.RANDOM_ENTITIES.tooltip.2=ʇuǝɹɹnɔ ǝɥʇ ʎq pǝᴉꞁddns ǝɹɐ sǝɹnʇxǝʇ ɯopuɐɹ ǝɥ⟘
 of.options.RANDOM_ENTITIES.tooltip.1=˙sǝɹnʇxǝʇ ʎʇᴉʇuǝ ǝɹoɯ ɹo oʍʇ sɐɥ ɥɔᴉɥʍ ʞɔɐd ǝɔɹnosǝɹ
 
@@ -503,14 +531,13 @@ of.options.CUSTOM_GUIS.tooltip.1=˙ʞɔɐd ǝɔɹnosǝɹ
 
 # Details
 
-of.options.CLOUDS=spnoꞁƆ
-of.options.CLOUDS.tooltip.7=spnoꞁƆ
-of.options.CLOUDS.tooltip.6=sɔᴉɥdɐɹ⅁ ᵷuᴉʇʇǝs ʎq ʇǝs sɐ - ʇꞁnɐɟǝᗡ  
-of.options.CLOUDS.tooltip.5=ɹǝʇsɐɟ 'ʎʇᴉꞁɐnb ɹǝʍoꞁ - ʇsɐℲ  
-of.options.CLOUDS.tooltip.4=ɹǝʍoꞁs 'ʎʇᴉꞁɐnb ɹǝɥᵷᴉɥ - ʎɔuɐℲ  
-of.options.CLOUDS.tooltip.3=ʇsǝʇsɐɟ 'spnoꞁɔ ou - ℲℲO  
-of.options.CLOUDS.tooltip.2=˙ᗡᘔ pǝɹǝpuǝɹ ǝɹɐ spnoꞁɔ ʇsɐℲ
-of.options.CLOUDS.tooltip.1=˙ᗡƐ pǝɹǝpuǝɹ ǝɹɐ spnoꞁɔ ʎɔuɐℲ
+options.renderClouds=spnoꞁƆ
+options.renderClouds.tooltip.6=spnoꞁƆ
+options.renderClouds.tooltip.5=ɹǝʇsɐɟ 'ʎʇᴉꞁɐnb ɹǝʍoꞁ - ʇsɐℲ  
+options.renderClouds.tooltip.4=ɹǝʍoꞁs 'ʎʇᴉꞁɐnb ɹǝɥᵷᴉɥ - ʎɔuɐℲ  
+options.renderClouds.tooltip.3=ʇsǝʇsɐɟ 'spnoꞁɔ ou - ℲℲO  
+options.renderClouds.tooltip.2=˙ᗡᘔ pǝɹǝpuǝɹ ǝɹɐ spnoꞁɔ ʇsɐℲ
+options.renderClouds.tooltip.1=˙ᗡƐ pǝɹǝpuǝɹ ǝɹɐ spnoꞁɔ ʎɔuɐℲ
 
 of.options.CLOUD_HEIGHT=ʇɥᵷᴉǝH pnoꞁƆ
 of.options.CLOUD_HEIGHT.tooltip.3=ʇɥᵷᴉǝH pnoꞁƆ
@@ -526,14 +553,14 @@ of.options.TREES.tooltip.3=ɹǝʍoꞁs 'ʎʇᴉꞁɐnb ʇsǝɥᵷᴉɥ - ʎɔuɐ
 of.options.TREES.tooltip.2=˙sǝʌɐǝꞁ ǝnbɐdo ǝʌɐɥ sǝǝɹʇ ʇsɐℲ
 of.options.TREES.tooltip.1=˙sǝʌɐǝꞁ ʇuǝɹɐdsuɐɹʇ ǝʌɐɥ sǝǝɹʇ ʇɹɐɯs puɐ ʎɔuɐℲ
 
-of.options.RAIN=ʍouS ⅋ uᴉɐᴚ
-of.options.RAIN.tooltip.7=ʍouS ⅋ uᴉɐᴚ
-of.options.RAIN.tooltip.6=sɔᴉɥdɐɹ⅁ ᵷuᴉʇʇǝs ʎq ʇǝs sɐ - ʇꞁnɐɟǝᗡ  
-of.options.RAIN.tooltip.5=ɹǝʇsɐɟ 'ʍous/uᴉɐɹ ʇɥᵷᴉꞁ -  ʇsɐℲ  
-of.options.RAIN.tooltip.4=ɹǝʍoꞁs 'ʍous/uᴉɐɹ ʎʌɐǝɥ - ʎɔuɐℲ  
-of.options.RAIN.tooltip.3=ʇsǝʇsɐɟ 'ʍous/uᴉɐɹ ou - ℲℲO  
-of.options.RAIN.tooltip.2=spunos uᴉɐɹ puɐ sǝɥsɐꞁds ǝɥʇ ℲℲO sᴉ uᴉɐɹ uǝɥM
-of.options.RAIN.tooltip.1=˙ǝʌᴉʇɔɐ ꞁꞁᴉʇs ǝɹɐ
+options.weatherRadius=snᴉpɐᴚ ʇɔǝɟɟƎ ɹǝɥʇɐǝM
+options.weatherRadius.tooltip.7=snᴉpɐᴚ ʇɔǝɟɟƎ ɹǝɥʇɐǝM
+options.weatherRadius.tooltip.6=ʇsǝʇsɐɟ 'ʍous/uᴉɐɹ ou - ℲℲO  
+options.weatherRadius.tooltip.5=ɹǝʇsɐɟ 'ʍous/uᴉɐɹ ʇɥᵷᴉꞁ - sʞɔoꞁᗺ ϛ  
+options.weatherRadius.tooltip.4=ɹǝʍoꞁs 'ʍous/uᴉɐɹ ʎʌɐǝɥ - sʞɔoꞁᗺ 0⥝  
+options.weatherRadius.tooltip.3=sʇɔǝɟɟǝ ʍous puɐ uᴉɐɹ ǝɹǝɥʍ ɐǝɹɐ ǝɥʇ ɟo snᴉpɐᴚ
+options.weatherRadius.tooltip.2=puɐ sǝɥsɐꞁds ǝɥʇ ℲℲO oʇ ʇǝs uǝɥM ˙ǝꞁqᴉsᴉʌ ǝɹɐ
+options.weatherRadius.tooltip.1=˙ǝʌᴉʇɔɐ ꞁꞁᴉʇs ǝɹɐ spunos uᴉɐɹ
 
 of.options.SKY=ʎʞS
 of.options.SKY.tooltip.4=ʎʞS
@@ -559,10 +586,10 @@ of.options.SHOW_CAPES.tooltip.1=sǝdɐɔ ɹǝʎɐꞁd ʍoɥs ʇou op - ℲℲO
 of.options.TRANSLUCENT_BLOCKS=sʞɔoꞁᗺ ʇuǝɔnꞁsuɐɹ⟘
 of.options.TRANSLUCENT_BLOCKS.tooltip.7=sʞɔoꞁᗺ ʇuǝɔnꞁsuɐɹ⟘
 of.options.TRANSLUCENT_BLOCKS.tooltip.6=sɔᴉɥdɐɹ⅁ ᵷuᴉʇʇǝs ʎq ʇǝs sɐ - ʇꞁnɐɟǝᗡ  
-of.options.TRANSLUCENT_BLOCKS.tooltip.5=(ʇꞁnɐɟǝp) ᵷuᴉpuǝꞁq ɹnoꞁoɔ ʇɔǝɹɹoɔ - ʎɔuɐℲ  
+of.options.TRANSLUCENT_BLOCKS.tooltip.5=(ɹǝʍoꞁs) ᵷuᴉpuǝꞁq ɹnoꞁoɔ ʇɔǝɹɹoɔ - ʎɔuɐℲ  
 of.options.TRANSLUCENT_BLOCKS.tooltip.4=(ɹǝʇsɐɟ) ᵷuᴉpuǝꞁq ɹnoꞁoɔ ʇsɐɟ - ʇsɐℲ  
 of.options.TRANSLUCENT_BLOCKS.tooltip.3=sʞɔoꞁq ʇuǝɔnꞁsuɐɹʇ ɟo ᵷuᴉpuǝꞁq ɹnoꞁoɔ ǝɥʇ sꞁoɹʇuoƆ
-of.options.TRANSLUCENT_BLOCKS.tooltip.2=(ǝɔᴉ 'ɹǝʇɐʍ 'ssɐꞁᵷ pǝuᴉɐʇs) ɹnoꞁoɔ ʇuǝɹǝɟɟᴉp ɥʇᴉʍ
+of.options.TRANSLUCENT_BLOCKS.tooltip.2=(ǝɔᴉ 'ɹǝʇɐʍ 'ssɐꞁᵷ pǝuᴉɐʇs) sɹnoꞁoɔ ʇuǝɹǝɟɟᴉp ɥʇᴉʍ
 of.options.TRANSLUCENT_BLOCKS.tooltip.1=˙ɯǝɥʇ uǝǝʍʇǝq ɹᴉɐ ɥʇᴉʍ ɹǝɥʇo ɥɔɐǝ puᴉɥǝq pǝɔɐꞁd uǝɥʍ
 
 of.options.HELD_ITEM_TOOLTIPS=sdᴉʇꞁoo⟘ ɯǝʇI pꞁǝH
@@ -588,15 +615,14 @@ options.entityShadows.tooltip.3=sʍopɐɥS ʎʇᴉʇuƎ
 options.entityShadows.tooltip.2=sʍopɐɥs ʎʇᴉʇuǝ ʍoɥs - NO  
 options.entityShadows.tooltip.1=sʍopɐɥs ʎʇᴉʇuǝ ʍoɥs ʇou op - ℲℲO  
 
-of.options.VIGNETTE=ǝʇʇǝuᵷᴉΛ
-of.options.VIGNETTE.tooltip.8=sɹǝuɹoɔ uǝǝɹɔs ǝɥʇ suǝʞɹɐp ʎꞁʇɥᵷᴉꞁs ɥɔᴉɥʍ ʇɔǝɟɟǝ ꞁɐnsᴉΛ
-of.options.VIGNETTE.tooltip.7=(ʇꞁnɐɟǝp) sɔᴉɥdɐɹ⅁ ᵷuᴉʇʇǝs ǝɥʇ ʎq ʇǝs sɐ - ʇꞁnɐɟǝᗡ  
-of.options.VIGNETTE.tooltip.6=(ɹǝʇsɐɟ) pǝꞁqɐsᴉp ǝʇʇǝuᵷᴉʌ - ʇsɐℲ  
-of.options.VIGNETTE.tooltip.5=(ɹǝʍoꞁs) pǝꞁqɐuǝ ǝʇʇǝuᵷᴉʌ - ʎɔuɐℲ  
-of.options.VIGNETTE.tooltip.4='SԀℲ ǝɥʇ uo ʇɔǝɟɟǝ ʇuɐɔᴉɟᴉuᵷᴉs ɐ ǝʌɐɥ ʎɐɯ ǝʇʇǝuᵷᴉʌ ǝɥ⟘
-of.options.VIGNETTE.tooltip.3=˙uǝǝɹɔsꞁꞁnɟ ᵷuᴉʎɐꞁd uǝɥʍ ʎꞁꞁɐᴉɔǝdsǝ
-of.options.VIGNETTE.tooltip.2=ʎꞁǝɟɐs uɐɔ puɐ ǝꞁʇqns ʎɹǝʌ sᴉ ʇɔǝɟɟǝ ǝʇʇǝuᵷᴉʌ ǝɥ⟘
-of.options.VIGNETTE.tooltip.1=˙pǝꞁqɐsᴉp ǝq
+options.vignette=ǝʇʇǝuᵷᴉΛ
+options.vignette.tooltip.7=sɹǝuɹoɔ uǝǝɹɔs ǝɥʇ suǝʞɹɐp ʎꞁʇɥᵷᴉꞁs ɥɔᴉɥʍ ʇɔǝɟɟǝ ꞁɐnsᴉΛ
+options.vignette.tooltip.6=(ɹǝʍoꞁs) pǝꞁqɐuǝ ǝʇʇǝuᵷᴉʌ - NO  
+options.vignette.tooltip.5=(ɹǝʇsɐɟ) pǝꞁqɐsᴉp ǝʇʇǝuᵷᴉʌ - ℲℲO  
+options.vignette.tooltip.4='SԀℲ ǝɥʇ uo ʇɔǝɟɟǝ ʇuɐɔᴉɟᴉuᵷᴉs ɐ ǝʌɐɥ ʎɐɯ ǝʇʇǝuᵷᴉʌ ǝɥ⟘
+options.vignette.tooltip.3=˙uǝǝɹɔsꞁꞁnɟ ᵷuᴉʎɐꞁd uǝɥʍ ʎꞁꞁɐᴉɔǝdsǝ
+options.vignette.tooltip.2=ʎꞁǝɟɐs uɐɔ puɐ ǝꞁʇqns ʎɹǝʌ sᴉ ʇɔǝɟɟǝ ǝʇʇǝuᵷᴉʌ ǝɥ⟘
+options.vignette.tooltip.1=˙pǝꞁqɐsᴉp ǝq
 
 of.options.DYNAMIC_FOV=ΛOℲ ɔᴉɯɐuʎᗡ
 of.options.DYNAMIC_FOV.tooltip.5=ΛOℲ ɔᴉɯɐuʎᗡ
@@ -645,10 +671,10 @@ of.options.FAST_RENDER.tooltip.3=sǝsɐǝɹɔǝp ɥɔᴉɥʍ ɯɥʇᴉɹoᵷꞁ�
 of.options.FAST_RENDER.tooltip.2=˙SԀℲ ǝɥʇ ǝsɐǝɹɔuᴉ ʎꞁꞁɐᴉʇuɐʇsqns ʎɐɯ puɐ pɐoꞁ ∩ԀƆ ǝɥʇ
 of.options.FAST_RENDER.tooltip.1=˙spoɯ ǝɯos ɥʇᴉʍ ʇɔᴉꞁɟuoɔ uɐɔ uoᴉʇdo sᴉɥ⟘
 
-of.options.FAST_MATH=sɥʇɐW ʇsɐℲ
-of.options.FAST_MATH.tooltip.6=sɥʇɐW ʇsɐℲ
-of.options.FAST_MATH.tooltip.5=(ʇꞁnɐɟǝp) sɥʇɐɯ pɹɐpuɐʇs - ℲℲO 
-of.options.FAST_MATH.tooltip.4=sɥʇɐɯ ɹǝʇsɐɟ - NO 
+of.options.FAST_MATH=ɥʇɐW ʇsɐℲ
+of.options.FAST_MATH.tooltip.6=ɥʇɐW ʇsɐℲ
+of.options.FAST_MATH.tooltip.5=(ʇꞁnɐɟǝp) ɥʇɐɯ pɹɐpuɐʇs - ℲℲO 
+of.options.FAST_MATH.tooltip.4=ɥʇɐɯ ɹǝʇsɐɟ - NO 
 of.options.FAST_MATH.tooltip.3=uɐɔ ɥɔᴉɥʍ suoᴉʇɔunɟ ()soɔ puɐ ()uᴉs pǝsᴉɯᴉʇdo sǝs∩
 of.options.FAST_MATH.tooltip.2=˙SԀℲ ǝɥʇ ǝsɐǝɹɔuᴉ puɐ ǝɥɔɐɔ ∩ԀƆ ǝɥʇ ǝsᴉꞁᴉʇn ɹǝʇʇǝq
 of.options.FAST_MATH.tooltip.1=˙uoᴉʇɐɹǝuǝᵷ pꞁɹoʍ ǝɥʇ ʇɔǝɟɟɐ ʎꞁꞁɐɯᴉuᴉɯ uɐɔ uoᴉʇdo sᴉɥ⟘
@@ -920,7 +946,7 @@ of.options.QUICK_INFO_LABELS.tooltip.5=sꞁǝqɐꞁ ʇɔɐdɯoɔ ʍoɥs - ʇɔɐ
 of.options.QUICK_INFO_LABELS.tooltip.4=sꞁǝqɐꞁ ꞁꞁnɟ ʍoɥs - ꞁꞁnℲ  
 of.options.QUICK_INFO_LABELS.tooltip.3=sǝʇɐuᴉpɹooɔ ꞁꞁnɟ puɐ sꞁǝqɐꞁ ꞁꞁnɟ ʍoɥs - pǝꞁᴉɐʇǝᗡ  
 of.options.QUICK_INFO_LABELS.tooltip.2=ǝuᴉꞁ ǝɔuɐɯɹoɟɹǝd ǝɥʇ pǝʇɔǝꞁǝs ǝɹɐ sꞁǝqɐꞁ ꞁꞁnɟ uǝɥM
-of.options.QUICK_INFO_LABELS.tooltip.1= ˙sǝuᴉꞁ oʍʇ uᴉ ʇᴉꞁds sᴉ (ǝʇɐɹǝɯɐɹɟ)
+of.options.QUICK_INFO_LABELS.tooltip.1=˙sǝuᴉꞁ oʍʇ uᴉ ʇᴉꞁds sᴉ (ǝʇɐɹǝɯɐɹɟ)
 
 of.options.QUICK_INFO_BACKGROUND=punoɹᵷʞɔɐᗺ
 of.options.QUICK_INFO_BACKGROUND.tooltip.5=punoɹᵷʞɔɐᗺ
@@ -941,3 +967,39 @@ of.options.CHAT_SHADOW=ʍopɐɥS ʇɐɥƆ
 of.options.CHAT_SHADOW.tooltip.3=ʍopɐɥS ʇɐɥƆ
 of.options.CHAT_SHADOW.tooltip.2=ʍopɐɥs ʇxǝʇ ǝsn - NO  
 of.options.CHAT_SHADOW.tooltip.1=ʍopɐɥs ʇxǝʇ ou - ℲℲO  
+
+# Vanilla
+options.textureFiltering.tooltip.8=ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘
+options.textureFiltering.tooltip.7=ʇsɐɟ 'ᵷuᴉɹǝʇꞁᴉɟ ou - ℲℲO  
+options.textureFiltering.tooltip.6=ʇsǝʍoꞁs - SS⅁ᴚ  
+options.textureFiltering.tooltip.5=ɹǝʍoꞁs - ɔᴉdoɹʇosᴉuⱯ  
+options.textureFiltering.tooltip.4=ʎꞁʇuɐɔᴉɟᴉuᵷᴉs sǝs∩ ˙sǝɹnʇxǝʇ pǝddɐɯdᴉɯ uᴉ sꞁᴉɐʇǝp sǝɹoʇsǝᴚ
+options.textureFiltering.tooltip.3=sʞɔɐd ǝɔɹnosǝɹ ᗡH ʍoꞁꞁɐ ʇou ʎɐɯ puɐ ʎɹoɯǝɯ ∩Ԁ⅁ ǝɹoɯ
+options.textureFiltering.tooltip.2=ɔᴉdoɹʇosᴉuⱯ <- ʎʇᴉꞁɐnꝹ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇoN ˙pǝpɐoꞁ ǝq oʇ
+options.textureFiltering.tooltip.1=˙ᵷuᴉsɐꞁɐᴉʇuⱯ puɐ ᵷuᴉɹǝʇꞁᴉℲ
+
+options.maxAnisotropy.tooltip.6=ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘ ɔᴉdoɹʇosᴉuⱯ
+options.maxAnisotropy.tooltip.5=ɹǝʇsɐɟ - xᘔ  
+options.maxAnisotropy.tooltip.4=ɹǝʍoꞁs - x8  
+options.maxAnisotropy.tooltip.3=˙ɔᴉdoɹʇosᴉuⱯ oʇ ʇǝs sᴉ ᵷuᴉɹǝʇꞁᴉℲ ǝɹnʇxǝ⟘ uǝɥʍ ǝʌᴉʇɔɐ ʎꞁuO
+options.maxAnisotropy.tooltip.2=ʎɹoɯǝɯ ∩Ԁ⅁ ǝɹoɯ ʎꞁʇuɐɔᴉɟᴉuᵷᴉs ǝsn sꞁǝʌǝꞁ ɹǝɥᵷᴉH
+options.maxAnisotropy.tooltip.1=˙pǝpɐoꞁ ǝq oʇ sʞɔɐd ǝɔɹnosǝɹ ᗡH ʍoꞁꞁɐ ʇou ʎɐɯ puɐ
+
+options.improvedTransparency.tooltip.5=ʎɔuǝɹɐdsuɐɹ⟘ pǝʌoɹdɯI
+options.improvedTransparency.tooltip.4=ɹǝʍoꞁs - NO  
+options.improvedTransparency.tooltip.3=ɹǝʇsɐɟ - ℲℲO  
+options.improvedTransparency.tooltip.2=˙SԀℲ ǝsɐǝɹɔǝp ʎɐɯ 'ᵷuᴉɹǝpuǝɹ ʎɔuǝɹɐdsuɐɹʇ ɹǝɟɟnq-ᴉʇꞁnW
+options.improvedTransparency.tooltip.1=˙sɹǝpɐɥS puɐ ᵷuᴉsɐᴉꞁɐᴉʇuⱯ ɥʇᴉʍ ǝꞁqᴉʇɐdɯoɔ ʇoN
+
+options.renderCloudsDistance.tooltip.4=ǝɔuɐʇsᴉᗡ ɹǝpuǝᴚ pnoꞁƆ
+options.renderCloudsDistance.tooltip.3=ʇsɐɟ - sʞunɥɔ ᘔƐ  
+options.renderCloudsDistance.tooltip.2=ɹǝʍoꞁs - sʞunɥɔ ߈9  
+options.renderCloudsDistance.tooltip.1=ʇsǝʍoꞁs - sʞunɥɔ 8ᘔ⥝  
+
+options.exclusiveFullscreen.tooltip.7=uǝǝɹɔsꞁꞁnℲ ǝʌᴉsnꞁɔxƎ
+options.exclusiveFullscreen.tooltip.6=ɹǝʇsɐɟ - NO  
+options.exclusiveFullscreen.tooltip.5=ɹǝʍoꞁs - ℲℲO  
+options.exclusiveFullscreen.tooltip.4=˙ǝpoɯ uǝǝɹɔsꞁꞁnɟ uᴉ ꞁoɹʇuoɔ ɹoʇᴉuoɯ ʇɔǝɹᴉp sǝs∩
+options.exclusiveFullscreen.tooltip.3=˙ᵷɐꞁ ʇnduᴉ ǝsnoɯ sǝsɐǝɹɔǝp puɐ SԀℲ sǝsɐǝɹɔuᴉ ʎꞁꞁɐns∩
+options.exclusiveFullscreen.tooltip.2=˙sɹoʇᴉuoɯ ǝꞁdᴉʇꞁnɯ ᵷuᴉsn uǝɥʍ pǝpuǝɯɯoɔǝɹ ʇoN
+options.exclusiveFullscreen.tooltip.1=¡⟘ᴚⱯ⟘SƎᴚ ɐ ɹǝʇɟɐ ǝʌᴉʇɔǝɟɟƎ
